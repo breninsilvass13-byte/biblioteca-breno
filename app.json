@@ -2,12 +2,13 @@
   "expo": {
     "name": "Emy Livros",
     "slug": "biblioteca-breno",
-    "version": "1.0.0",
+    "version": "1.0.0","icon": "./Icon.png",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "splash": {
       "resizeMode": "contain",
-      "backgroundColor": "#14100D"
+      "backgroundColor": "#14100D",
+      "image": "./Icon.png"
     },
     "ios": {
       "supportsTablet": true,
@@ -16,7 +17,8 @@
     "android": {
       "package": "com.breno.biblioteca",
       "adaptiveIcon": {
-        "backgroundColor": "#14100D"
+        "backgroundColor": "#14100D",
+      "foregroundImage": "./Icon.png"
       }
     }
   }
