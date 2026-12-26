@@ -15,7 +15,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - run: npm install
+      - run: npm install && npm install babel-preset-expo
       - run: npx expo prebuild --platform android
       - run: chmod +x gradlew && ./gradlew assembleRelease
         working-directory: android
